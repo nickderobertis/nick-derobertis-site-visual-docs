@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "shots": [
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "desktop"
+      },
+      "hash": "c3e622379b6ff0b0a77916bab31e1568895c484bfff324de07fa41db0cf7566a",
+      "image": "standalone/happy/desktop.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "tablet"
+      },
+      "hash": "d1bd98ae89c71e076744f55ab49f7412ad5b4dd1d83d4459b1f595a2d2b9217f",
+      "image": "standalone/happy/tablet.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "mobile"
+      },
+      "hash": "0aa2be4a463a6a99ef982f99598d137ec64a12bf3e90d0d4686e1ad59e26e706",
+      "image": "standalone/happy/mobile.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "desktop"
+      },
+      "hash": "da40ca8e662a61daa2b858d2bb64b062986b018aed73cbd626fa919e45b7bc06",
+      "image": "host-composed/happy/desktop.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "tablet"
+      },
+      "hash": "fcaa73d03726ce2f7c8b555c3029fc3ea9d132082fd0a3bfac69d9a823ed5d8b",
+      "image": "host-composed/happy/tablet.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "mobile"
+      },
+      "hash": "9664728dabd11099630e766aff50ae9a5ec782a3cd5e05e88131173a303689d4",
+      "image": "host-composed/happy/mobile.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "empty",
+        "viewport": "desktop"
+      },
+      "hash": "63b68cd45d6f0aaf6d8df04fb13a320c8f64b23477a92af89601fd0cf37e876b",
+      "image": "standalone/empty/desktop.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "empty",
+        "viewport": "desktop"
+      },
+      "hash": "63b68cd45d6f0aaf6d8df04fb13a320c8f64b23477a92af89601fd0cf37e876b",
+      "image": "host-composed/empty/desktop.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "loading",
+        "viewport": "desktop"
+      },
+      "hash": "64435fc6eb80eafd6ee7c78c8d9e25ac1f0636c4e3d2cf2de87564c8fddd1348",
+      "image": "standalone/loading/desktop.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "error",
+        "viewport": "desktop"
+      },
+      "hash": "0c2b507e637b0d5385e70f9e568db567e27a747f8851c0b3099978eef912f707",
+      "image": "standalone/error/desktop.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "error",
+        "viewport": "desktop"
+      },
+      "hash": "6231396410c5040d5b0d9e3596a56b0d4d2f6597afbf8c13d8a14190c9173b10",
+      "image": "host-composed/error/desktop.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "expanded",
+        "viewport": "desktop"
+      },
+      "hash": "ce2c11a6b6a36cd713c9a1c101ae8032f277958243f2db4dd3af603d85eabb7e",
+      "image": "standalone/expanded/desktop.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "expanded",
+        "viewport": "desktop"
+      },
+      "hash": "28c82dbcefabfdc6099c7ac9ce3440f1b178266475a930701a036c37ffbade0f",
+      "image": "host-composed/expanded/desktop.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "empty",
+        "viewport": "tablet"
+      },
+      "hash": "632f2b0931173be2a6ad3ac505af80836648e48c2d0b408bb86b3d7f100ef8e2",
+      "image": "standalone/empty/tablet.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "empty",
+        "viewport": "mobile"
+      },
+      "hash": "f4ff95fc3ef020ca29d9e377e43b9f4dc1a860f32e3c6560402c38be0801019a",
+      "image": "standalone/empty/mobile.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "empty",
+        "viewport": "tablet"
+      },
+      "hash": "3edf3c22288cedff9c313219cfb816e9dbc5530c631d572b51d674d0188b180b",
+      "image": "host-composed/empty/tablet.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "empty",
+        "viewport": "mobile"
+      },
+      "hash": "ed19a2d37394507d7b555976bdd72f343f1fb55ac80240f3be6ffe62d0507f7c",
+      "image": "host-composed/empty/mobile.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "loading",
+        "viewport": "tablet"
+      },
+      "hash": "cc448d4b34c1e64d2441c6fdefda0362e4f1fefdc30d20e69201737ab2988df3",
+      "image": "standalone/loading/tablet.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "loading",
+        "viewport": "mobile"
+      },
+      "hash": "60dbd69f284bfb5ef02e2d42cf415e19011959e406ffa32f3c647f53b9c39485",
+      "image": "standalone/loading/mobile.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "error",
+        "viewport": "tablet"
+      },
+      "hash": "67b079ee6d7264531a55d680c92110c6f493c8b3047aaeb04bc5c7944893c18e",
+      "image": "standalone/error/tablet.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "error",
+        "viewport": "mobile"
+      },
+      "hash": "3de96c16280820273e5d52e5003cfde1e9c4d0b5195abab36aece1edae54eca6",
+      "image": "standalone/error/mobile.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "error",
+        "viewport": "tablet"
+      },
+      "hash": "b4d83da57c5613367514c10aa0ad9ea822c5aa99c1cca168d23f1984f3830782",
+      "image": "host-composed/error/tablet.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "error",
+        "viewport": "mobile"
+      },
+      "hash": "3de96c16280820273e5d52e5003cfde1e9c4d0b5195abab36aece1edae54eca6",
+      "image": "host-composed/error/mobile.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "expanded",
+        "viewport": "tablet"
+      },
+      "hash": "1f04b4f2a11a400b8ff379937c47eedfbdc4264caabaaaf1449a074e26c1e721",
+      "image": "standalone/expanded/tablet.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "standalone",
+        "state": "expanded",
+        "viewport": "mobile"
+      },
+      "hash": "3d366c2e1eb5dc6ae6cd70479fdece03d6b632897dea2be1d656435c6cc8bb14",
+      "image": "standalone/expanded/mobile.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "expanded",
+        "viewport": "tablet"
+      },
+      "hash": "562c62485952f7c1f1661cf93f61306e37f32e86ab5a91cec9bfa7306e3c3caf",
+      "image": "host-composed/expanded/tablet.png"
+    },
+    {
+      "name": "courses",
+      "toggles": {
+        "render": "host-composed",
+        "state": "expanded",
+        "viewport": "mobile"
+      },
+      "hash": "d8c85eca64104071f4e9100ed642e945c2dde4feabc7904de2b11e728a0e8026",
+      "image": "host-composed/expanded/mobile.png"
+    }
+  ]
+}

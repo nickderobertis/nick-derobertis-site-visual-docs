@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "shots": [
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "desktop"
+      },
+      "hash": "1e862344d24121ca12d9acf32872d97998feb918042b93cb41af2dd80f21e80e",
+      "image": "standalone/happy/desktop.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "tablet"
+      },
+      "hash": "646db0eca9acdaabe88a9e0a500677ee2ad1d3b77e9d6a79a04a2c34ac3c818e",
+      "image": "standalone/happy/tablet.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "mobile"
+      },
+      "hash": "8f1efa9225db5c71c9057330ff617f238d49b37e2c603e6de180320c5c4ae7de",
+      "image": "standalone/happy/mobile.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "desktop"
+      },
+      "hash": "d9c2764373e45fa2f3a6f3db7530a3a3401230f4fb457dccdef107a5133d1b05",
+      "image": "host-composed/happy/desktop.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "tablet"
+      },
+      "hash": "436e38e660fe00c5888f988e2c8f119fb3ad4b663f4f146ec336b57f6d5e0925",
+      "image": "host-composed/happy/tablet.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "mobile"
+      },
+      "hash": "336dd05b7309b9beafe828dfd0177abf8ad0ecb1be90611da5bbc18d1162a10b",
+      "image": "host-composed/happy/mobile.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "all",
+        "viewport": "desktop"
+      },
+      "hash": "74ef576c87a6b0df0f3b463d61b5a1569308b578ece46cf8c31e3a4ff12dae27",
+      "image": "standalone/all/desktop.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "all",
+        "viewport": "desktop"
+      },
+      "hash": "39f0928ba289af994e51f092d59e14ceb125dd27876761189513512b56c6232a",
+      "image": "host-composed/all/desktop.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "empty",
+        "viewport": "desktop"
+      },
+      "hash": "7b0598bb92f69d04e649d7cf794004ca236c14b63780d7bd233dad1242e16e8a",
+      "image": "standalone/empty/desktop.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "empty",
+        "viewport": "desktop"
+      },
+      "hash": "d9ec4d8c9a14b5441cdc27bbb57b82d8f9c52ffbd1faddfec2328951ee0051ee",
+      "image": "host-composed/empty/desktop.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "loading",
+        "viewport": "desktop"
+      },
+      "hash": "b294940e072b80373f9b3bec843891f15d28807942cd8b5f0bd3bb42da723045",
+      "image": "standalone/loading/desktop.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "error",
+        "viewport": "desktop"
+      },
+      "hash": "3de6a1bb64b06f858f9d4cb9dd7a083e9c32dbeef54bd1b3273bc2f59ac62589",
+      "image": "standalone/error/desktop.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "error",
+        "viewport": "desktop"
+      },
+      "hash": "af319d9c4a31a7e181955ae0be751465c30b35829e2d617d4a0626e89e75843a",
+      "image": "host-composed/error/desktop.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "all",
+        "viewport": "tablet"
+      },
+      "hash": "c25454bd272f109b026f2813b9e31449ebfe97b11646cb972df0b6d9da74d642",
+      "image": "standalone/all/tablet.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "all",
+        "viewport": "mobile"
+      },
+      "hash": "6f9adc84624bbda814f11a718a0c283dd6acde9caca47ec1475cf3dea6fa19f5",
+      "image": "standalone/all/mobile.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "all",
+        "viewport": "tablet"
+      },
+      "hash": "53b012a9d0ae207e69b503f3f695cf4cc39c12839fcc72830218c868bc36b640",
+      "image": "host-composed/all/tablet.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "all",
+        "viewport": "mobile"
+      },
+      "hash": "e42f54e91f45030d2fce55b8723b7ff8af94c5f434957260f36499d46dc9aaca",
+      "image": "host-composed/all/mobile.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "empty",
+        "viewport": "tablet"
+      },
+      "hash": "c49f74ceae2ea1038275975c79b8dba6de3ada347ce9ba94d074f92ae2ead25d",
+      "image": "standalone/empty/tablet.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "empty",
+        "viewport": "mobile"
+      },
+      "hash": "16da4472c7e222ec3cdc2706faea0e252499d07274c00aadb0c6c20cfb4588fe",
+      "image": "standalone/empty/mobile.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "empty",
+        "viewport": "tablet"
+      },
+      "hash": "f99bd7f46eec7de58b2fac6f7850137756eb17140d11f0095ca19cd10a33bd4e",
+      "image": "host-composed/empty/tablet.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "empty",
+        "viewport": "mobile"
+      },
+      "hash": "16da4472c7e222ec3cdc2706faea0e252499d07274c00aadb0c6c20cfb4588fe",
+      "image": "host-composed/empty/mobile.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "loading",
+        "viewport": "tablet"
+      },
+      "hash": "c09c5cae699e9b63def0b311d8b812f1fe30496f31dd0130b88cbd4187047f94",
+      "image": "standalone/loading/tablet.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "loading",
+        "viewport": "mobile"
+      },
+      "hash": "2c3fd2c0d728684fb2f0688e5c0bea122976382a43ae11eeb11b9d1b725bf399",
+      "image": "standalone/loading/mobile.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "error",
+        "viewport": "tablet"
+      },
+      "hash": "568b15857d53417459cbeccb7102c002f5673eb600de7926e758441366b391f2",
+      "image": "standalone/error/tablet.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "standalone",
+        "state": "error",
+        "viewport": "mobile"
+      },
+      "hash": "073642a4ae3628d880964f03b53fa1225259f09cb30a47a1569182e88fb2400e",
+      "image": "standalone/error/mobile.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "error",
+        "viewport": "tablet"
+      },
+      "hash": "f0c669ff119ec426d4e82b1d7598dee1e9a8cf6ab814dbf9991c540454edc315",
+      "image": "host-composed/error/tablet.png"
+    },
+    {
+      "name": "awards",
+      "toggles": {
+        "render": "host-composed",
+        "state": "error",
+        "viewport": "mobile"
+      },
+      "hash": "073642a4ae3628d880964f03b53fa1225259f09cb30a47a1569182e88fb2400e",
+      "image": "host-composed/error/mobile.png"
+    }
+  ]
+}
