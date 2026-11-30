@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "shots": [
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "desktop"
+      },
+      "hash": "a213212b4b364487d0623c45c91f4c11d0c40a0d00b865cd56a0490c052e9937",
+      "image": "standalone/happy/desktop.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "tablet"
+      },
+      "hash": "99590d4c3c0d341a21f5196a504f1ce509cd5bfdef5f71733a3ab8a0f7f5b7fe",
+      "image": "standalone/happy/tablet.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "mobile"
+      },
+      "hash": "6c02f09d5d246252f64021805c02949d9835b4ec33c85e3ccdb436cd8718168d",
+      "image": "standalone/happy/mobile.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "desktop"
+      },
+      "hash": "0afc7f3ed567361ad3097e9b3f7a1eb4e6d147b7aed22b905b92a1043bd9e32e",
+      "image": "host-composed/happy/desktop.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "tablet"
+      },
+      "hash": "1b1a0cf9add9751136bd5f1c11be07da184778835944e7426f5004f99553c112",
+      "image": "host-composed/happy/tablet.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "mobile"
+      },
+      "hash": "2971f7d3f7631dda8c15e30b70151db4f45269c8f2c4942389ec7de4800389ef",
+      "image": "host-composed/happy/mobile.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "empty",
+        "viewport": "desktop"
+      },
+      "hash": "7ec395d8ea6f00343465296868b3f74b61ec89ad76095d86ed658c9c92a32f32",
+      "image": "standalone/empty/desktop.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "host-composed",
+        "state": "empty",
+        "viewport": "desktop"
+      },
+      "hash": "23f0fe5b68ba1533250eac0e2f09589d00c525c28cae0efd0f87ab30aedfbe0f",
+      "image": "host-composed/empty/desktop.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "loading",
+        "viewport": "desktop"
+      },
+      "hash": "89f05cb1ad7662753abf459eb452f2583bdf8a77b3372cf44c46b2c96deceaf9",
+      "image": "standalone/loading/desktop.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "error",
+        "viewport": "desktop"
+      },
+      "hash": "69b0151976c13bdb5dbbffd1ca6b9fb9fae65ae9bfb380d7dd22edcfe266b7db",
+      "image": "standalone/error/desktop.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "host-composed",
+        "state": "error",
+        "viewport": "desktop"
+      },
+      "hash": "1cc68525fab925fa2f662b089fad6631d4a4abcb4c2500eaef79c7c1e3758be8",
+      "image": "host-composed/error/desktop.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "empty",
+        "viewport": "tablet"
+      },
+      "hash": "01e9a2e4a4d85abc4e057babed543678b8d39acd75ae398e068b327205f87b6b",
+      "image": "standalone/empty/tablet.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "empty",
+        "viewport": "mobile"
+      },
+      "hash": "5184a368775d18220a1a5f2d7bc6d81fa4a1b275d5fe60287994ee175bd31265",
+      "image": "standalone/empty/mobile.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "host-composed",
+        "state": "empty",
+        "viewport": "tablet"
+      },
+      "hash": "582c61ba0b35ec8d7a4ce15a91212a41e7a1eff3cd08e0f5fe3365429ffc4213",
+      "image": "host-composed/empty/tablet.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "host-composed",
+        "state": "empty",
+        "viewport": "mobile"
+      },
+      "hash": "18a1dae72015716702821364cc49beaa4ee1364d458f647cc7eadeb681ba329b",
+      "image": "host-composed/empty/mobile.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "loading",
+        "viewport": "tablet"
+      },
+      "hash": "5947404ab6dfeec90670d66c5893ec3ec4d6220369467dda7f193c1acf9a533f",
+      "image": "standalone/loading/tablet.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "loading",
+        "viewport": "mobile"
+      },
+      "hash": "e4dfe6fa7cde071909b966c0fc4c0663d8f6841bf2830e413f609d60ff762d96",
+      "image": "standalone/loading/mobile.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "error",
+        "viewport": "tablet"
+      },
+      "hash": "5726d357a2a43f4e578efaa48ea85c2bf6987915c275d0295bd22b1f985cee7a",
+      "image": "standalone/error/tablet.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "standalone",
+        "state": "error",
+        "viewport": "mobile"
+      },
+      "hash": "6704ce1e9f3af188ae463f906b658f22214f2bb658ba03573bb0364a140862dc",
+      "image": "standalone/error/mobile.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "host-composed",
+        "state": "error",
+        "viewport": "tablet"
+      },
+      "hash": "d62d13a65984391da85e9e636f9263e6014364d590dd72e770bb678964d1e49b",
+      "image": "host-composed/error/tablet.png"
+    },
+    {
+      "name": "home",
+      "toggles": {
+        "render": "host-composed",
+        "state": "error",
+        "viewport": "mobile"
+      },
+      "hash": "e158cc27503f7b4cd78578c9b35b9fcd552901f307cd5ae63e2358e2a902f028",
+      "image": "host-composed/error/mobile.png"
+    }
+  ]
+}
