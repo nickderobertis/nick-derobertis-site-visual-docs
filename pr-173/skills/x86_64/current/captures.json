@@ -1,0 +1,285 @@
+{
+  "schema": 1,
+  "shots": [
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "desktop"
+      },
+      "hash": "5dee94d496702750b06bcdd616905c7aea62bf4eb9a27b44695504fbbdcc9c72",
+      "image": "standalone/happy/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "tablet"
+      },
+      "hash": "c5ff0a575fed35ac5b1a10a7c6e0f1325b7bd1853215e4c7ee152456e60a3057",
+      "image": "standalone/happy/tablet.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "happy",
+        "viewport": "mobile"
+      },
+      "hash": "384d9b9f852caa86f1998a881ec411a3dd89f218444aef2210c625c6f3322bc1",
+      "image": "standalone/happy/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "desktop"
+      },
+      "hash": "60cf2ee271ac9f193785b77a1c92c2726fe7e66983eb7f5a442882e4f41d5cd3",
+      "image": "host-composed/happy/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "tablet"
+      },
+      "hash": "eee014d83a9e8a6ebcb5e69e9772643c66fb90b499a9a207b26827e41bc4fe51",
+      "image": "host-composed/happy/tablet.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "happy",
+        "viewport": "mobile"
+      },
+      "hash": "4622e106cff6901ef882be5b10f0bf85f4bc7d4a0bfbcd479bfb42ebeeaffd27",
+      "image": "host-composed/happy/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "empty",
+        "viewport": "desktop"
+      },
+      "hash": "396ef75bc5fb9f32c288923b004bed910cca05fe3bedb9bfc021c23ad490c2fb",
+      "image": "standalone/empty/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "empty",
+        "viewport": "desktop"
+      },
+      "hash": "11d91b0b179b7bc5ae73b4b621b5eae05d1795af703def8bdff5dba8fe687726",
+      "image": "host-composed/empty/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "loading",
+        "viewport": "desktop"
+      },
+      "hash": "4a8c2a3b9234552849ab2425289b12cf9d90fd56d39791fb44e2cbb783ed42e6",
+      "image": "standalone/loading/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "error",
+        "viewport": "desktop"
+      },
+      "hash": "5f4d8a957035cd997fbc134834fa314c1a99c7a65b8dd8037603e06b667b2f88",
+      "image": "standalone/error/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "error",
+        "viewport": "desktop"
+      },
+      "hash": "3d0e52d6df5c97febad76167af4b1ed13cde8f71a4dd8de648334a1fbfd6897f",
+      "image": "host-composed/error/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "expanded",
+        "viewport": "desktop"
+      },
+      "hash": "7b11f33b04932022019ea117192438434824ad089ea4fec730db39aed2385ff0",
+      "image": "standalone/expanded/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "expanded",
+        "viewport": "desktop"
+      },
+      "hash": "876c37f3f599fa8ca9e867253f876ff6ecf41d4d808eec777fdce167003bec5d",
+      "image": "host-composed/expanded/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "dropdowns",
+        "viewport": "desktop"
+      },
+      "hash": "207e84ea66123be89606a984ef45abff6afd51cabc9a2f221d6f66ca49d9fe00",
+      "image": "standalone/dropdowns/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "dropdowns",
+        "viewport": "desktop"
+      },
+      "hash": "18770b848666380b1a6515aa1ad6057e511ec265d23155d5def03448744f2196",
+      "image": "host-composed/dropdowns/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "stats",
+        "viewport": "desktop"
+      },
+      "hash": "39b0abbb1f151c3deaf111de5c39644ec81d893228bcd9393ad4b04bfba60f59",
+      "image": "standalone/stats/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "stats",
+        "viewport": "desktop"
+      },
+      "hash": "e5436a4bad41bf5ed03bd1cbd21f66bfa263df18d2af7167fe9743ca403c7eb4",
+      "image": "host-composed/stats/desktop.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "empty",
+        "viewport": "mobile"
+      },
+      "hash": "fd07e218d656e14c289cf3335aec3c8674faf6659e6ab0e2c5baf2231d12c7ec",
+      "image": "standalone/empty/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "empty",
+        "viewport": "mobile"
+      },
+      "hash": "e1c65e34546c5ec2c58efb3d5a530dc4f328c3b54497835f8ec39d0ee9bc585f",
+      "image": "host-composed/empty/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "loading",
+        "viewport": "mobile"
+      },
+      "hash": "1106436449736e550cd679843999355ceaac33a65017eb05484076cc4b07fefd",
+      "image": "standalone/loading/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "error",
+        "viewport": "mobile"
+      },
+      "hash": "b06319fdee80a56d2daf16590dc3cae0e4a31713e6cbb09541673194475fa261",
+      "image": "standalone/error/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "error",
+        "viewport": "mobile"
+      },
+      "hash": "b06319fdee80a56d2daf16590dc3cae0e4a31713e6cbb09541673194475fa261",
+      "image": "host-composed/error/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "expanded",
+        "viewport": "mobile"
+      },
+      "hash": "42e8abc3b764398f819f42895f90b7c216917b2513c0817b2b161c40861d0392",
+      "image": "standalone/expanded/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "expanded",
+        "viewport": "mobile"
+      },
+      "hash": "ad49f53f8113459b113f2f7dcb173cd8615f4761c4783309656b496b065938db",
+      "image": "host-composed/expanded/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "dropdowns",
+        "viewport": "mobile"
+      },
+      "hash": "74b7248548103f0e3ec76a6cbf2700ee6d170e469b399810175f11788c9ab373",
+      "image": "standalone/dropdowns/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "dropdowns",
+        "viewport": "mobile"
+      },
+      "hash": "801325439126b89dbb81513d62908d3d8539f3eafee3ba8667e9526ba17a11cb",
+      "image": "host-composed/dropdowns/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "standalone",
+        "state": "stats",
+        "viewport": "mobile"
+      },
+      "hash": "089bc0b91bc2ee56147d352e57272266163e90a36d9fa1274382fab90c816dd7",
+      "image": "standalone/stats/mobile.png"
+    },
+    {
+      "name": "skills",
+      "toggles": {
+        "render": "host-composed",
+        "state": "stats",
+        "viewport": "mobile"
+      },
+      "hash": "08539c71113274db97f8aed2684fc08002e91d6a8609e6008839542f193fdf79",
+      "image": "host-composed/stats/mobile.png"
+    }
+  ]
+}
