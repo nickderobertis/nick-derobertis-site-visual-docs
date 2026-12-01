@@ -8,7 +8,7 @@
         "state": "happy",
         "viewport": "desktop"
       },
-      "hash": "1be5920876986e3368fc5aa9f4e33fcdb96dc1e4b1384f6788a7b15e2e37b36f",
+      "hash": "3671c6e49aef499dcd670329ca4db25aabff3f413d11bcd2c297a332a3888cc2",
       "image": "standalone/happy/desktop.png"
     },
     {
@@ -18,7 +18,7 @@
         "state": "happy",
         "viewport": "tablet"
       },
-      "hash": "421754849c0555473dcbf64ff0b1e18a4e0119eb7c7979116e3807957b7178eb",
+      "hash": "601b2d02f8bf840c296e6b21e0a4932b87fa813df2645c1535b78e3a1a3823a6",
       "image": "standalone/happy/tablet.png"
     },
     {
@@ -28,7 +28,7 @@
         "state": "happy",
         "viewport": "mobile"
       },
-      "hash": "e8a495c2d46f78781cb618381c8b8ae54f36962400813c0891f3e7e234a75a73",
+      "hash": "c060bf931122c934bcea9876dc9acab8223d0b87d7eaffb29720360d796583e6",
       "image": "standalone/happy/mobile.png"
     },
     {
@@ -38,7 +38,7 @@
         "state": "happy",
         "viewport": "desktop"
       },
-      "hash": "3eb9d835b354763afd7674faca4a7ab4acc98af1dae28c914567bdf362af037e",
+      "hash": "149502b53a0abdbfab1eba5d2a02047c94e7ea254a6a488a66033bed1124648a",
       "image": "host-composed/happy/desktop.png"
     },
     {
@@ -48,7 +48,7 @@
         "state": "happy",
         "viewport": "tablet"
       },
-      "hash": "8b84d067c666daccc132dec53ecf546a7b4aae98d96aa2433860dbef05e59a18",
+      "hash": "ba4f5a44051ace9f87cc719f1e495e20cec69a39571d5e2ecd00693676ff9bd1",
       "image": "host-composed/happy/tablet.png"
     },
     {
@@ -58,7 +58,7 @@
         "state": "happy",
         "viewport": "mobile"
       },
-      "hash": "cb2f777db535662157ad0fb8baa3a65d1819b8fa439d9f86b6818d327e18bd73",
+      "hash": "36895f799f7b28c05295aaefaa21ec2185f146e76e54ac66a21784753e7b3889",
       "image": "host-composed/happy/mobile.png"
     },
     {
